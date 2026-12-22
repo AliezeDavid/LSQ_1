@@ -20,3 +20,10 @@ The solution demonstrates how to initialize a Stack in Java and push elements in
 - Any IDE or terminal-based Java compiler
 
 ## 📎 Output Example
+
+```text
+false
+[Java, IFT, INS, Maths]
+[Java, IFT]
+IFT
+```
